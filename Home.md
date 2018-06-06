@@ -2,16 +2,16 @@
 
 # System
 
-vim /etc/default/keboard
+`vim /etc/default/keboard`
 
-curl ipinfo.io/ip
+`curl ipinfo.io/ip`
 
-curl -s checkip.dyndns.org | sed -e 's/.*Current IP Address: //' -e 's/<.*$//'
+`curl -s checkip.dyndns.org | sed -e 's/.*Current IP Address: //' -e 's/<.*$//'`
 
-shutdown -h now
-shutdown -h 0
-systemctl start\restart\status myservice.service
-netstat -an
+`shutdown -h now`
+`shutdown -h 0`
+`systemctl start\restart\status myservice.service`
+`netstat -an`
 
 # Services
 SSH
