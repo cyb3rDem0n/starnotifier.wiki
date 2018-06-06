@@ -1,6 +1,6 @@
-Welcome to the starnotifier wiki!
+### Welcome to the starnotifier wiki!
 
-#System
+# System
 
 vim /etc/default/keboard
 
@@ -13,7 +13,7 @@ shutdown -h 0
 systemctl start\restart\status myservice.service
 netstat -an
 
-#Service
+# Services
 SSH
 vi /etc/ssh/sshd_config
 
@@ -25,7 +25,7 @@ yum install wget
 
 --MY SQL (MariaDB is a community-developed fork of the MySQL relational database management system)
 
-#Installation
+# Installation
 
 //The installation command adds the MySQL Yum repository to your system's //repository list and downloads the GnuPG key to check the integrity of the //software packages.
 
@@ -55,6 +55,6 @@ FireWall
 firewall-cmd --add-port=3306/tcp
 firewall-cmd --permanent --add-port=3306/tcp
 
-#important
+# important
 edit the file /etc/mysql/mariadb.conf.d vim 50-server.cnf
 and comment the line bind_address=127.0.0.1
