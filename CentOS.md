@@ -39,20 +39,29 @@ _//The installation command adds the MySQL Yum repository to your system's //rep
 
 # Configuration
 `vi /etc/my.cnf` _Add skip-grant-tables under [mysqld]_
+
 `systemctl restart mysqld`
+
 `mysql -u root -p`
+
 `mysql> flush privileges;`
+
 `ALTER USER 'root'@'localhost' IDENTIFIED BY 'NewPassword';`
+
 `vi /etc/my.cnf and remove/comment skip-grant-tables`
+
 `systemctl restart mysqld`
+
 `mysql -u root -p`
 
 **Users Acces Configuration**
 `GRANT ALL PRIVILEGES ON *.* TO ‘username’@’%’ IDENTIFIED BY 'password' WITH GRANT OPTION;`
+
 `FLUSH PRIVILEGES;`
 
 **FireWall**
 `firewall-cmd --add-port=3306/tcp`
+
 `firewall-cmd --permanent --add-port=3306/tcp`
 
 **important**
