@@ -2,16 +2,13 @@
 
 **System**
 
-`vim /etc/default/keboard`
-
-`curl ipinfo.io/ip`
-
-`curl -s checkip.dyndns.org | sed -e 's/.*Current IP Address: //' -e 's/<.*$//'`
-
-`shutdown -h now`
-`shutdown -h 0`
-`systemctl start\restart\status myservice.service`
-`netstat -an`
+* `vim /etc/default/keboard`
+* `curl ipinfo.io/ip`
+* `curl -s checkip.dyndns.org | sed -e 's/.*Current IP Address: //' -e 's/<.*$//'`
+* `shutdown -h now`
+* `shutdown -h 0`
+* `systemctl start\restart\status myservice.service`
+* `netstat -an`
 
 # Services
 **SSH**
@@ -23,19 +20,21 @@
 **WGET**
 `yum install wget`
 
-_--MY SQL (MariaDB is a community-developed fork of the MySQL relational database management system)_
+_MY SQL (MariaDB is a community-developed fork of the MySQL relational database management system)_
 
 # Installation
 
 _//The installation command adds the MySQL Yum repository to your system's //repository list and downloads the GnuPG key to check the integrity of the //software packages._
 
-_yum localinstall mysql57-community-release-el7-{version-number}.noarch.rpm_
+`yum localinstall mysql57-community-release-el7-{version-number}.noarch.rpm`
 
-_//check repo list_
+**check repo list**
 `yum repolist enabled | grep "mysql.*-community.*"`
 
 `wget http://repo.mysql.com/mysql57-community-release-el7.rpm`
+
 `rpm -ivh mysql57-community-release-el7.rpm`
+
 `yum install mysql-server`
 
 # Configuration
